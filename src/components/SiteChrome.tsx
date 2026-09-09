@@ -29,7 +29,7 @@ export function SiteFooter() {
     <footer className="mx-auto max-w-6xl px-6 pt-32 pb-16">
       <p className="font-display text-5xl leading-[1.05] md:text-7xl">
         Let&apos;s make something{" "}
-        <span className="hero-word text-bloom">beautiful.</span>
+        <span className="hero-word text-bloom">meaningful.</span>
       </p>
       <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-4 text-sm text-muted-foreground">
         <a href={`mailto:${EMAIL}`} className="link-underline hover:text-foreground">
