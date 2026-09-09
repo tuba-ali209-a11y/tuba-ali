@@ -41,7 +41,7 @@ export function SiteFooter() {
       </p>
       <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-4 text-sm text-muted-foreground">
         <a href={`mailto:${EMAIL}`} className="link-underline hover:text-foreground">
-          {EMAIL}
+          Email
         </a>
         <a
           href={LINKEDIN}
