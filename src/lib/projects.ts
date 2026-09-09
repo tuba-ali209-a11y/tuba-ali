@@ -16,6 +16,12 @@ export type Project = {
   category: string;
   cover: string;
   blurb: string;
+  /** Who the work was for, shown under the title. */
+  client: string;
+  about: string;
+  role: string;
+  timeline: string;
+  tools: string;
   gallery: string[];
 };
 
@@ -30,6 +36,11 @@ export const projects: Project[] = [
     category: "UX & Product Design",
     cover: tiny_guide_img,
     blurb: "A UX case study designing a supportive companion app for new parents.",
+    client: "for new & first-time parents",
+    about: "Tiny Guide is a parenting companion built around the moments that actually matter: small daily wins, gentle prompts, and a place to keep the things you learn. I researched what overwhelms new parents, then designed a calm home screen that surfaces one helpful thing at a time instead of an endless feed.",
+    role: "UX & Product Designer",
+    timeline: "2026",
+    tools: "Figma, FigJam",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/5478f9a4-2882-46e8-a247-951dbc2343c9_rw_1920.png?h=060d1fb6eac790de6c8368ce24bb29cb",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/47d24e4e-1f93-411a-a13c-ce55510e0833_rw_1920.png?h=bb75047a0f6539dd2b0a5120c8e82781",
@@ -62,6 +73,11 @@ export const projects: Project[] = [
     category: "UX & Product Design",
     cover: patrika_img,
     blurb: "A career guidance app that helps students navigate choices with confidence and clarity.",
+    client: "for students choosing a career path",
+    about: "Patrika is a career guidance app for students who feel lost between streams, exams, and expectations. I mapped where students drop off, then rebuilt the flow into short guided steps so every session ends with a clear next action rather than more questions.",
+    role: "UX & Product Designer",
+    timeline: "2024",
+    tools: "Figma, FigJam",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/2cba1c24-1eea-4a40-ad84-31f0de777596_rw_3840.jpg?h=088260656f468473f6feff20caf4743e",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/a37a0351-4960-4208-8f09-dff441f02a33_rw_3840.jpg?h=27c7a21bcdbcb9bedb835da6da1b13f0",
@@ -103,6 +119,11 @@ export const projects: Project[] = [
     category: "UX & Product Design",
     cover: ecommerce_img,
     blurb: "Building an e-commerce experience from a reusable design system foundation.",
+    client: "for a homeware brand, Wabi-Sabi",
+    about: "A full commerce experience built on a reusable design system, so every page — listing, product, cart, checkout — is assembled from the same components. I defined the tokens, type scale, and component library first, then designed the storefront on top of it.",
+    role: "Visual & UX Designer",
+    timeline: "2025",
+    tools: "Figma, Design Tokens",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/75830f90-ce7d-4048-badf-e23586a71b69_rw_1920.png?h=5e06e71232d17f5b7dd6cf8b0aa30ab5",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/06485a46-95fe-4e23-8453-12dba85c534a_rw_1920.png?h=524d9d8c6d602332559449fbdc4c1ff9",
@@ -131,6 +152,11 @@ export const projects: Project[] = [
     category: "UX & Product Design",
     cover: apple_health_img,
     blurb: "A redesign exercise refining Apple Health for clarity and reduced cognitive load.",
+    client: "a self-initiated redesign study",
+    about: "Apple Health holds an enormous amount of data and asks the user to make sense of it. I audited the information hierarchy, cut the noise, and reorganised the summary around what people actually check daily — with clearer grouping and far less cognitive load.",
+    role: "UX Designer",
+    timeline: "2024",
+    tools: "Figma",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/97c3eb96-a7be-43a3-af17-da1c134d9633_rw_1920.jpg?h=8962932cbd6b3a2d2fa7dd7e2b9e32d8",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/eebcbfd2-1ec2-42ff-a530-2621fb5fc78b_rw_1920.jpg?h=1df9493f91c9830138cf1ec4b11d6be2",
@@ -156,6 +182,11 @@ export const projects: Project[] = [
     category: "Research & Experiments",
     cover: microwave_img,
     blurb: "Reimagining the most confusing household interface with research and AI-assisted design.",
+    client: "a study of everyday interfaces",
+    about: "The microwave is the classic UX villain: dozens of buttons for a task that needs two. I ran observational research on how people really use one, then designed an interface that gets to heat-this-now in a single gesture, testing AI-assisted variations along the way.",
+    role: "UX Researcher & Designer",
+    timeline: "2025",
+    tools: "Figma, AI tooling",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/dcb8d8b4-455e-4bed-8c50-d9bef349c5f7_rw_1920.png?h=86d181f8bcdc935a68cf16a07cc8f2a5",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/ce8a7d1e-6999-4149-b027-44c88f68c98c_rw_1920.png?h=7ed3269067ba703979bc394509f468ae",
@@ -207,6 +238,11 @@ export const projects: Project[] = [
     category: "Research & Experiments",
     cover: gen_ai_img,
     blurb: "A research study and paper on how generative AI is reshaping UI/UX practice.",
+    client: "an academic research study",
+    about: "A research study and written paper on how generative AI is changing UI/UX practice — where it genuinely speeds up the work, where it flattens design thinking, and what the craft looks like on the other side.",
+    role: "Researcher & Author",
+    timeline: "2026",
+    tools: "Literature review, Surveys",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/94587ada-05ca-4464-ad3c-16905d2153a0_rw_1920.jpg?h=af090c00d55288772f2a9ba5fc1cac18",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/0d21fb31-a448-4e15-9938-b5df91b52551_rw_1920.jpg?h=13e15c5e6d1ed1ced05fff1f0a6139e4",
@@ -246,6 +282,11 @@ export const projects: Project[] = [
     category: "Research & Experiments",
     cover: animal_welfare_img,
     blurb: "Applying end-to-end UX processes to an animal welfare challenge in the real world.",
+    client: "for street & shelter animals",
+    about: "An end-to-end UX project applied to a real-world problem: connecting people who spot an animal in distress with the volunteers and shelters who can act. Research, journey mapping, and interface design, taken from problem framing through to prototype.",
+    role: "UX Designer & Researcher",
+    timeline: "2025",
+    tools: "Figma, FigJam",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/ace4b14f-90b2-4e5f-9395-d2a78e52016f_rw_1920.png?h=aae6d6841e56b48b29b5e24078a419a0",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/8544d918-0621-4212-b98c-c68756f69460_rw_1920.png?h=be5ef73613846b2f54b8ff1f4ecda1e5",
@@ -288,6 +329,11 @@ export const projects: Project[] = [
     category: "Graphic Design",
     cover: vehicle_graphics_img,
     blurb: "Vehicle graphics for an intercity luxury bus \u2014 history meets fresh perspective, designed for legibility at speed.",
+    client: "for an intercity luxury bus, Lucknow \u2192 Varanasi",
+    about: "Livery for an intercity luxury coach running between two cities thick with history. The graphics draw on local craft motifs and reinterpret them at scale, built to stay legible on a moving vehicle and to wrap cleanly around windows and panels.",
+    role: "Graphic Designer",
+    timeline: "2025",
+    tools: "Illustrator, Photoshop, Procreate",
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/c1c5e2dc-8724-4338-86c7-05c563fc3da4_rw_1920.jpg?h=c5a61668a6b4b41c1ee8ce62cf4952fe",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/bffea500-a6b1-45f5-9eed-652a703660ec_rw_1920.png?h=97b6ca31fb614211abbd5940e131a913",

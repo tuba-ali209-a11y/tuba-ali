@@ -39,20 +39,40 @@ function ProjectPage() {
           ← All work
         </Link>
 
-        <header className="pt-10 pb-16 md:pt-16 md:pb-24">
-          <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
-            <h1 className="font-display text-4xl leading-tight md:text-6xl">
-              {project.title}
-            </h1>
-            <span className="text-sm text-muted-foreground">{project.year}</span>
-          </div>
-          <p className="mt-4 max-w-2xl text-lg text-muted-foreground">
-            {project.blurb}
+        <header className="pt-10 md:pt-16">
+          <h1 className="font-display text-5xl leading-[1.05] md:text-7xl">
+            {project.title}
+          </h1>
+          <p className="mt-4 font-display text-2xl text-muted-foreground md:text-3xl">
+            {project.client}
           </p>
-          <p className="mt-6 text-xs tracking-widest text-muted-foreground uppercase">
-            {project.category}
+          <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
+            {project.subtitle}
           </p>
         </header>
+
+        <section className="grid gap-12 border-t border-border pt-14 pb-20 md:grid-cols-[1fr_auto] md:gap-20 md:pb-28">
+          <div>
+            <p className="text-xs tracking-widest text-muted-foreground uppercase">
+              About
+            </p>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed">{project.about}</p>
+          </div>
+          <dl className="space-y-8 md:w-56">
+            {[
+              ["My Role", project.role],
+              ["Timeline", project.timeline],
+              ["Tools", project.tools],
+            ].map(([label, value]) => (
+              <div key={label}>
+                <dt className="text-xs tracking-widest text-muted-foreground uppercase">
+                  {label}
+                </dt>
+                <dd className="mt-2">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
 
         <div className="space-y-6 pb-24">
           {project.gallery.map((src, i) => (
