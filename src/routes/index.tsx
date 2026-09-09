@@ -10,13 +10,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Tuba Ali is a designer and artist crafting thoughtful, end-to-end digital products through research, problem-solving, and play.",
+          "Tuba Ali is a UX designer combining research, strategy, and visual thinking to create thoughtful digital experiences.",
       },
       { property: "og:title", content: "Tuba Ali — UX/UI Designer & Artist" },
       {
         property: "og:description",
         content:
-          "Designer and artist passionate about research, problem-solving, art, and end-to-end digital products.",
+          "Tuba Ali is a UX designer combining research, strategy, and visual thinking to create thoughtful digital experiences.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -34,11 +34,12 @@ function Index() {
         {/* Hero */}
         <section className="pt-16 pb-28 md:pt-24 md:pb-40">
           <h1 className="max-w-4xl font-display text-5xl leading-[1.08] md:text-7xl">
-            Tuba Ali is a designer &amp; artist crafting{" "}
+            <span className="italic">Tuba Ali</span> is a UX designer combining{" "}
+            <span className="hero-word text-sky">research</span>,{" "}
+            <span className="hero-word text-spark">strategy</span>, and visual
+            thinking to create{" "}
             <span className="hero-word text-leaf">thoughtful</span> digital
-            products through <span className="hero-word text-sky">research</span>
-            , <span className="hero-word text-spark">problem-solving</span>, and{" "}
-            <span className="hero-word text-bloom">play.</span>
+            experiences.
           </h1>
           <a
             href="#work"
