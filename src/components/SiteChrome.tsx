@@ -1,0 +1,50 @@
+import { Link } from "@tanstack/react-router";
+
+export const EMAIL = "hello@tubaali.design";
+export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
+
+export function SiteNav() {
+  return (
+    <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-8">
+      <Link to="/" className="leading-tight">
+        <span className="block font-display text-xl">Tuba Ali</span>
+        <span className="block text-xs tracking-widest text-muted-foreground uppercase">
+          Designer & Artist
+        </span>
+      </Link>
+      <nav className="flex items-center gap-8 text-sm">
+        <Link to="/about" className="link-underline text-muted-foreground hover:text-foreground">
+          About
+        </Link>
+        <a href={`mailto:${EMAIL}`} className="link-underline text-muted-foreground hover:text-foreground">
+          Email
+        </a>
+      </nav>
+    </header>
+  );
+}
+
+export function SiteFooter() {
+  return (
+    <footer className="mx-auto max-w-6xl px-6 pt-32 pb-16">
+      <p className="font-display text-5xl leading-[1.05] md:text-7xl">
+        Let&apos;s make something{" "}
+        <span className="hero-word text-bloom">beautiful.</span>
+      </p>
+      <div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-4 text-sm text-muted-foreground">
+        <a href={`mailto:${EMAIL}`} className="link-underline hover:text-foreground">
+          {EMAIL}
+        </a>
+        <a
+          href={LINKEDIN}
+          target="_blank"
+          rel="noreferrer"
+          className="link-underline hover:text-foreground"
+        >
+          LinkedIn
+        </a>
+        <span className="ml-auto">made with care, {new Date().getFullYear()}</span>
+      </div>
+    </footer>
+  );
+}
