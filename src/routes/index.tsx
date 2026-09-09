@@ -10,13 +10,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Tuba Ali is a designer and artist crafting thoughtful, end-to-end digital products through research, problem-solving, and play.",
+          "Tuba Ali is a UX designer combining research, strategy, and visual thinking to create thoughtful digital experiences.",
       },
       { property: "og:title", content: "Tuba Ali — UX/UI Designer & Artist" },
       {
         property: "og:description",
         content:
-          "Designer and artist passionate about research, problem-solving, art, and end-to-end digital products.",
+          "Tuba Ali is a UX designer combining research, strategy, and visual thinking to create thoughtful digital experiences.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
