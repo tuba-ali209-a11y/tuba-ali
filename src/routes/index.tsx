@@ -52,7 +52,7 @@ function Index() {
         <div id="work" className="scroll-mt-8 space-y-28 pb-8">
           {categories.map((cat) => (
             <section key={cat}>
-              <h2 className="mb-10 text-sm font-medium tracking-widest text-muted-foreground uppercase">
+              <h2 className="mb-10 text-sm font-bold tracking-widest text-muted-foreground uppercase">
                 {cat}
               </h2>
               <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
