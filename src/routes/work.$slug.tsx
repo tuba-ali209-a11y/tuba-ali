@@ -25,7 +25,7 @@ export const Route = createFileRoute("/work/$slug")({
 function ProjectPage() {
   const project = Route.useLoaderData();
   const idx = projects.findIndex((p) => p.slug === project.slug);
-  const next = projects[(idx + 1) % projects.length];
+  const next = projects[(idx + 1) % projects.length]!;
 
   return (
     <div className="min-h-screen">
