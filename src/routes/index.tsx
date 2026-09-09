@@ -1,24 +1,73 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { categories, projects } from "@/lib/projects";
+import { ProjectCard } from "@/components/ProjectCard";
+import { SiteNav, SiteFooter } from "@/components/SiteChrome";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "Tuba Ali — UX/UI Designer & Artist" },
+      {
+        name: "description",
+        content:
+          "Tuba Ali is a designer and artist crafting thoughtful, end-to-end digital products through research, problem-solving, and play.",
+      },
+      { property: "og:title", content: "Tuba Ali — UX/UI Designer & Artist" },
+      {
+        property: "og:description",
+        content:
+          "Designer and artist passionate about research, problem-solving, art, and end-to-end digital products.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen">
+      <SiteNav />
+
+      <main className="mx-auto max-w-6xl px-6">
+        {/* Hero */}
+        <section className="pt-16 pb-28 md:pt-24 md:pb-40">
+          <h1 className="max-w-4xl font-display text-5xl leading-[1.08] md:text-7xl">
+            Tuba Ali is a designer &amp; artist crafting{" "}
+            <span className="hero-word text-leaf">thoughtful</span> digital
+            products through <span className="hero-word text-sky">research</span>
+            , <span className="hero-word text-spark">problem-solving</span>, and{" "}
+            <span className="hero-word text-bloom">play.</span>
+          </h1>
+          <a
+            href="#work"
+            className="link-underline mt-12 inline-block text-sm tracking-widest text-muted-foreground uppercase hover:text-foreground"
+          >
+            Explore projects ↓
+          </a>
+        </section>
+
+        {/* Work, grouped by type */}
+        <div id="work" className="scroll-mt-8 space-y-28 pb-8">
+          {categories.map((cat) => (
+            <section key={cat}>
+              <h2 className="mb-10 text-sm font-medium tracking-widest text-muted-foreground uppercase">
+                {cat}
+              </h2>
+              <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
+                {projects
+                  .filter((p) => p.category === cat)
+                  .map((p) => (
+                    <ProjectCard key={p.slug} project={p} />
+                  ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      </main>
+
+      <SiteFooter />
     </div>
   );
 }
