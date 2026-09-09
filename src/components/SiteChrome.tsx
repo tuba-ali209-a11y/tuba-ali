@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-export const EMAIL = "hello@tubaali.design";
+export const EMAIL = "Tubaali002@gmail.com";
 export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
 
 export function SiteNav() {
