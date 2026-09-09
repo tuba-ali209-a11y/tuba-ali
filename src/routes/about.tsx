@@ -32,20 +32,24 @@ function About() {
           Hi! I&apos;m <span className="hero-word text-spark">Tuba.</span>
         </h1>
         <div className="mt-10 space-y-6 text-lg leading-relaxed text-muted-foreground">
+          <p>I like to look a little closer.</p>
           <p>
-            I&apos;m a designer and artist passionate about research,
-            problem-solving, art, and end-to-end digital products.
+            At the things people overlook, the stories hidden in everyday
+            experiences, and the small details that shape how we feel and
+            behave. I&apos;m Tuba Ali—a UX designer and illustrator, curious
+            about people and the worlds they create around themselves.
           </p>
           <p>
-            My work spans UX/UI design, research, and graphic design — from
-            career-literacy apps and parenting companions to culture-inspired
-            vehicle graphics. I love taking a fuzzy problem, digging into how
-            people actually behave, and shaping it into something clear,
-            useful, and a little bit delightful.
+            My practice moves between research, UX, visual design, and
+            illustration. I enjoy finding connections between them and turning
+            observations into work that feels thoughtful, clear, and human.
+            Growing up in Lucknow, surrounded by its architecture, craft, and
+            layered stories, has also shaped how I look at people, places, and
+            everyday life.
           </p>
           <p>
-            When I&apos;m not designing screens, I&apos;m studying how
-            generative AI is reshaping the craft — and making art.
+            For me, design is less about making things look right—and more about
+            discovering what makes them meaningful.
           </p>
         </div>
         <div className="mt-14 flex flex-wrap gap-x-10 gap-y-4 text-sm">
