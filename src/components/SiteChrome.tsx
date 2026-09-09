@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import logoAsset from "@/assets/logo.png.asset.json";
 
 export const EMAIL = "Tubaali002@gmail.com";
 export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
@@ -6,10 +7,17 @@ export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
 export function SiteNav() {
   return (
     <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-8">
-      <Link to="/" className="leading-tight">
-        <span className="block font-display text-xl">Tuba Ali</span>
-        <span className="block text-xs tracking-widest text-muted-foreground uppercase">
-          Designer & Artist
+      <Link to="/" className="flex items-center gap-4 leading-tight">
+        <img
+          src={logoAsset.url}
+          alt="Tuba Ali monogram"
+          className="h-11 w-auto brightness-0 invert"
+        />
+        <span className="hidden sm:block">
+          <span className="block font-display text-xl">Tuba Ali</span>
+          <span className="block text-xs tracking-widest text-muted-foreground uppercase">
+            Designer &amp; Artist
+          </span>
         </span>
       </Link>
       <nav className="flex items-center gap-8 text-sm">
