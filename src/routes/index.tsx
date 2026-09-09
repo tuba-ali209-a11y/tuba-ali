@@ -34,11 +34,12 @@ function Index() {
         {/* Hero */}
         <section className="pt-16 pb-28 md:pt-24 md:pb-40">
           <h1 className="max-w-4xl font-display text-5xl leading-[1.08] md:text-7xl">
-            Tuba Ali is a designer &amp; artist crafting{" "}
+            <span className="italic">Tuba Ali</span> is a UX designer combining{" "}
+            <span className="hero-word text-sky">research</span>,{" "}
+            <span className="hero-word text-spark">strategy</span>, and visual
+            thinking to create{" "}
             <span className="hero-word text-leaf">thoughtful</span> digital
-            products through <span className="hero-word text-sky">research</span>
-            , <span className="hero-word text-spark">problem-solving</span>, and{" "}
-            <span className="hero-word text-bloom">play.</span>
+            experiences.
           </h1>
           <a
             href="#work"
