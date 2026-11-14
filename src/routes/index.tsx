@@ -32,8 +32,8 @@ function Index() {
 
       <main className="mx-auto max-w-6xl px-6">
         {/* Hero */}
-        <section className="pt-16 pb-28 md:pt-24 md:pb-40">
-          <h1 className="max-w-4xl font-display text-5xl leading-[1.08] md:text-7xl">
+        <section className="pt-14 pb-24 sm:pt-20 sm:pb-32 lg:pt-24 lg:pb-40">
+          <h1 className="mx-auto max-w-5xl text-center font-display text-4xl leading-[1.12] text-balance sm:text-5xl md:text-6xl lg:text-7xl">
             <span className="italic">Tuba Ali</span> is a UX designer combining{" "}
             <span className="hero-word text-sky">research</span>,{" "}
             <span className="hero-word text-spark">strategy</span>, and visual
@@ -43,7 +43,7 @@ function Index() {
           </h1>
           <a
             href="#work"
-            className="link-underline mt-12 inline-block text-sm tracking-widest text-muted-foreground uppercase hover:text-foreground"
+            className="link-underline mx-auto mt-10 block w-fit text-center text-sm tracking-widest text-muted-foreground uppercase hover:text-foreground sm:mt-12"
           >
             Explore projects ↓
           </a>
