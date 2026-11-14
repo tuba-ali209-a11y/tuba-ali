@@ -24,8 +24,7 @@ export const Route = createFileRoute("/work/$slug")({
 
 function ProjectPage() {
   const project = Route.useLoaderData();
-  const idx = projects.findIndex((p) => p.slug === project.slug);
-  const next = projects[(idx + 1) % projects.length]!;
+  const otherProjects = projects.filter((p) => p.slug !== project.slug).slice(0, 3);
 
   return (
     <div className="min-h-screen">
@@ -87,11 +86,11 @@ function ProjectPage() {
         </div>
 
         <section className="border-t border-border pt-16 pb-8">
-          <p className="mb-8 text-sm tracking-widest text-muted-foreground uppercase">
-            Next project
-          </p>
-          <div className="max-w-xl">
-            <ProjectCard project={next} />
+          <h2 className="mb-8 font-display text-3xl sm:text-4xl">More projects</h2>
+          <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+            {otherProjects.map((otherProject) => (
+              <ProjectCard key={otherProject.slug} project={otherProject} />
+            ))}
           </div>
         </section>
       </main>
