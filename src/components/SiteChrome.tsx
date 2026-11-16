@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import logoAsset from "@/assets/logo.png.asset.json";
 
-export const EMAIL = "Tubaali002@gmail.com";
+export const EMAIL = "Thisisali209@gmail.com";
 export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
 
 export function SiteNav() {
