@@ -1,0 +1,2 @@
+- [x] Complete the About page with resume-based profile details and a downloadable resume.
+- [x] Move mobile project-card details below the image, outside the image card.

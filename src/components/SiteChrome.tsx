@@ -2,7 +2,7 @@ import { Link } from "@tanstack/react-router";
 import logoAsset from "@/assets/logo.png.asset.json";
 
 export const EMAIL = "Thisisali209@gmail.com";
-export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali";
+export const LINKEDIN = "https://www.linkedin.com/in/tuba-ali-002/";
 
 export function SiteNav() {
   return (
