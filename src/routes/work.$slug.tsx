@@ -73,14 +73,14 @@ function ProjectPage() {
           </dl>
         </section>
 
-        <div className="space-y-6 pb-24">
+        <div className="pb-24">
           {project.gallery.map((src, i) => (
             <img
               key={src}
               src={src}
               alt={`${project.title} — case study image ${i + 1}`}
               loading="lazy"
-              className="w-full rounded-2xl bg-card"
+              className="block w-full bg-card"
             />
           ))}
         </div>
