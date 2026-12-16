@@ -24,6 +24,7 @@ export const Route = createFileRoute("/work/$slug")({
 
 function ProjectPage() {
   const project = Route.useLoaderData();
+  const { video } = project;
   const otherProjects = projects.filter((p) => p.slug !== project.slug).slice(0, 3);
 
   return (
@@ -75,13 +76,25 @@ function ProjectPage() {
 
         <div className="pb-24">
           {project.gallery.map((src, i) => (
-            <img
-              key={src}
-              src={src}
-              alt={`${project.title} — case study image ${i + 1}`}
-              loading="lazy"
-              className="block w-full bg-card"
-            />
+            <div key={src}>
+              <img
+                src={src}
+                alt={`${project.title} — case study image ${i + 1}`}
+                loading="lazy"
+                className="block w-full bg-card"
+              />
+              {video && video.afterGalleryImage === i + 1 && (
+                <div className="aspect-video w-full">
+                  <iframe
+                    src={video.embedUrl}
+                    title={video.title}
+                    loading="lazy"
+                    allowFullScreen
+                    className="block size-full border-0"
+                  />
+                </div>
+              )}
+            </div>
           ))}
         </div>
 

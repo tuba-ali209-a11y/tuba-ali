@@ -23,6 +23,11 @@ export type Project = {
   timeline: string;
   tools: string;
   gallery: string[];
+  video?: {
+    embedUrl: string;
+    afterGalleryImage: number;
+    title: string;
+  };
 };
 
 export const categories = ["UX & Product Design", "Research & Experiments", "Graphic Design"] as const;
@@ -334,6 +339,12 @@ export const projects: Project[] = [
     role: "Graphic Designer",
     timeline: "2025",
     tools: "Illustrator, Photoshop, Procreate",
+    video: {
+      embedUrl:
+        "https://www-ccv.adobe.io/v1/player/ccv/INNmCVv29Hb/embed?bgcolor=%23191919&lazyLoading=true&api_key=BehancePro2View",
+      afterGalleryImage: 2,
+      title: "Kala Katha — project video",
+    },
     gallery: [
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/c1c5e2dc-8724-4338-86c7-05c563fc3da4_rw_1920.jpg?h=c5a61668a6b4b41c1ee8ce62cf4952fe",
       "https://cdn.myportfolio.com/567aaf19-d268-4c7d-9910-b183d7e37bfe/bffea500-a6b1-45f5-9eed-652a703660ec_rw_1920.png?h=97b6ca31fb614211abbd5940e131a913",
