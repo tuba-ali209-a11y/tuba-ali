@@ -32,7 +32,7 @@ function Index() {
 
       <main className="mx-auto max-w-6xl px-6">
         {/* Hero */}
-        <section className="pt-14 pb-24 sm:pt-20 sm:pb-32 lg:pt-24 lg:pb-40">
+        <section className="pt-20 pb-32 sm:pt-24 sm:pb-40 lg:pt-28 lg:pb-48">
           <h1 className="mx-auto max-w-5xl text-center font-display text-4xl leading-[1.12] text-balance sm:text-5xl md:text-6xl lg:text-7xl">
             I'm <span className="italic">Tuba Ali</span>. I design{" "}
             <span className="hero-word text-sky">
