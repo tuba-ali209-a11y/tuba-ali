@@ -36,8 +36,10 @@ function Index() {
           <h1 className="mx-auto max-w-5xl text-center font-display text-4xl leading-[1.12] text-balance sm:text-5xl md:text-6xl lg:text-7xl">
             I'm <span className="italic">Tuba Ali</span>. I design{" "}
             <span className="hero-word text-sky">
-              experiences grounded in research
+              experiences
             </span>{" "}
+            <span className="hero-word text-spark">grounded</span>{" "}
+            <span className="hero-word text-leaf">in research</span>{" "}
             and brought to life through interaction.
           </h1>
           <a
