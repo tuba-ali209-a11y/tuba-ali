@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Button } from "@/components/ui/button";
-import resumeAsset from "@/assets/tuba-ali-resume.pdf.asset.json";
+import resumeAsset from "@/assets/tuba-ali-ixd-resume.pdf.asset.json";
 import { SiteNav, SiteFooter, EMAIL, LINKEDIN } from "@/components/SiteChrome";
 
 export const Route = createFileRoute("/about")({
@@ -10,13 +10,13 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Meet Tuba Ali, an interaction designer and UX researcher working across HCI, design research, prototyping, and emerging technologies.",
+          "Meet Tuba Ali, an interaction designer and UX researcher based in Lucknow, working across HCI, design research, and emerging technologies.",
       },
       { property: "og:title", content: "About — Tuba Ali" },
       {
         property: "og:description",
         content:
-          "Meet Tuba Ali, an interaction designer and UX researcher working across HCI, design research, prototyping, and emerging technologies.",
+          "Meet Tuba Ali, an interaction designer and UX researcher based in Lucknow, working across HCI, design research, and emerging technologies.",
       },
       { property: "og:type", content: "profile" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -35,30 +35,28 @@ function About() {
             Hi! I&apos;m <span className="hero-word text-spark">Tuba.</span>
           </h1>
           <p className="mt-8 font-display text-3xl leading-snug md:text-4xl">
-            Interaction designer, UX researcher, and artist exploring how people
-            make sense of the world around them.
+            Interaction designer and UX researcher bringing research, HCI, and
+            emerging technologies into thoughtful digital and immersive
+            experiences.
           </p>
           <div className="mt-8 max-w-3xl space-y-5 text-base leading-relaxed text-muted-foreground md:text-lg">
-            <p>I like to look a little closer.</p>
             <p>
-              At the things people overlook, the stories hidden in everyday
-              experiences, and the small details that shape how we feel and
-              behave. I&apos;m curious about people and the worlds they create
-              around themselves.
+              Based in Lucknow, I work across user-centered design, HCI, design
+              research, and emerging technologies. My practice brings research,
+              usability evaluation, interaction design, and prototyping
+              together to make complex experiences clearer and more human.
             </p>
             <p>
-              My practice moves between research, UX, visual design, and
-              illustration. I enjoy finding connections between them and
-              turning observations into work that feels thoughtful, clear, and
-              human. Growing up in Lucknow, surrounded by its architecture,
-              craft, and layered stories, has also shaped how I look at people,
-              places, and everyday life.
+              Across 2.6 years of experience, I&apos;ve contributed to
+              interdisciplinary research, client projects, digital products,
+              and visual communication. I enjoy moving between research and
+              making—turning what I learn into useful interfaces, prototypes,
+              and systems.
             </p>
             <p>
-              With an M.Des in Interaction Design, I bring user-centered design,
-              HCI, and research methods together with prototyping and emerging
-              technologies. For me, design is less about making things look
-              right—and more about discovering what makes them meaningful.
+              I&apos;m especially interested in research-led, studio-based, and
+              interdisciplinary design education, and in how emerging
+              technologies can support people, places, and the natural world.
             </p>
           </div>
           <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4 text-sm">
@@ -74,7 +72,7 @@ function About() {
               LinkedIn
             </a>
             <Button asChild variant="outline" className="rounded-none">
-              <a href={resumeAsset.url} download="Tuba-Ali-Resume.pdf">
+              <a href={resumeAsset.url} download="Tuba-Ali-IxD-Resume.pdf">
                 Download resume
               </a>
             </Button>
@@ -91,8 +89,8 @@ function About() {
                 <h3 className="text-lg font-medium">M.Des — Interaction Design</h3>
                 <p className="mt-1 text-muted-foreground">UPES, Dehradun</p>
                 <p className="mt-2 text-sm text-muted-foreground">
-                  CGPA 8.89/10 · HCI, UX Research, Emerging Technologies, and
-                  Immersive Experience Design
+                  CGPA 8.89/10 · Interaction Design, UX Research, HCI, Emerging
+                  Technologies, and Immersive Experience Design
                 </p>
               </div>
               <p className="shrink-0 text-sm text-muted-foreground">2024–2026</p>
@@ -114,14 +112,28 @@ function About() {
           <div className="space-y-8">
             <article>
               <div className="flex flex-col justify-between gap-1 sm:flex-row sm:gap-8">
-                <h3 className="text-lg font-medium">UX/UI Designer · Thor Solutions Pvt. Ltd.</h3>
-                <p className="shrink-0 text-sm text-muted-foreground">3 months</p>
+                <h3 className="text-lg font-medium">Summer Internship — Shodh Grant Project · UPES</h3>
+                <p className="shrink-0 text-sm text-muted-foreground">6 months</p>
               </div>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-                Designed responsive websites, applications, and dashboards.
-                Restructured information architecture and sitemaps, then turned
-                requirements into wireframes, interaction flows, and polished
-                web and mobile prototypes.
+                Contributed to interdisciplinary research on emerging
+                technologies for Himalayan wildlife monitoring and
+                biodiversity conservation. Collaborated on AI-based ecosystem
+                monitoring solutions and designed a management dashboard for
+                wildlife and poaching analysis.
+              </p>
+            </article>
+            <article>
+              <div className="flex flex-col justify-between gap-1 sm:flex-row sm:gap-8">
+                <h3 className="text-lg font-medium">UX/UI Designer · Thor Solutions Pvt. Ltd.</h3>
+                <p className="shrink-0 text-sm text-muted-foreground">6 months</p>
+              </div>
+              <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
+                Designed responsive websites, applications, and dashboards for
+                client projects, contributing to a reported 10% increase in
+                overall engagement. Restructured information architecture and
+                sitemaps, then translated requirements into wireframes,
+                interaction flows, and high-fidelity web and mobile prototypes.
               </p>
             </article>
             <article>
@@ -154,33 +166,46 @@ function About() {
           </h2>
           <div className="space-y-7">
             <article>
-              <h3 className="text-lg font-medium">Wabi-Sabi · E-commerce concept</h3>
+              <h3 className="text-lg font-medium">Aussie Divers Phuket · Website UI</h3>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-                Translated the Japanese philosophy of imperfection and
-                simplicity into an online shopping experience centered on
-                authenticity and individuality.
+                Designed a complete website flow for scuba diving trips and
+                courses, bringing together destinations, trip options, boat
+                information, and booking enquiries in an easy-to-navigate
+                experience.
               </p>
             </article>
             <article>
-              <h3 className="text-lg font-medium">Journey Box · Spatial journaling</h3>
+              <h3 className="text-lg font-medium">JIF Electricals · Energy management dashboard</h3>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-                Explored a mixed-reality journaling companion combining smart
-                glasses, a journal app, and haptic interaction, with attention to
-                gesture and privacy.
+                Designed desktop and mobile interfaces for monitoring power
+                consumption, grid usage, meters, places, reports, and account
+                settings, with structured data visualisation and reusable UI
+                components.
               </p>
             </article>
             <article>
               <h3 className="text-lg font-medium">The Microwave Oven · HCI case study</h3>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-                Studied a familiar physical interface through interviews, task
-                analysis, heuristic evaluation, and human-factors principles.
+                Investigated a familiar physical interface through interviews,
+                task analysis, heuristic evaluation, and human-factors
+                principles; redesigned interaction cues and button labels, and
+                explored an AI-assisted companion app.
               </p>
             </article>
             <article>
-              <h3 className="text-lg font-medium">Kala Katha · Vehicle graphic</h3>
+              <h3 className="text-lg font-medium">Wabi-Sabi Pottery Platform · E-commerce concept</h3>
               <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
-                Celebrated the craft and cultural heritage along the Lucknow–
-                Varanasi route through contemporary visual communication.
+                Shaped an e-commerce platform around the Japanese philosophy of
+                imperfection and simplicity, translating its ideas into the
+                platform&apos;s visual language and interactions.
+              </p>
+            </article>
+            <article>
+              <h3 className="text-lg font-medium">Parenting Companion — Tiny Guide · UX case study</h3>
+              <p className="mt-2 max-w-3xl leading-relaxed text-muted-foreground">
+                Researched what overwhelms new and first-time parents, then
+                designed a calm companion app with small daily wins, gentle
+                prompts, and managed screen time for children.
               </p>
             </article>
           </div>
@@ -190,29 +215,42 @@ function About() {
           <h2 className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
             Practice
           </h2>
-          <div className="grid gap-8 sm:grid-cols-2">
+          <div className="grid gap-x-8 gap-y-7 sm:grid-cols-2">
+            <div>
+              <h3 className="font-medium">UX &amp; HCI</h3>
+              <p className="mt-3 leading-relaxed text-muted-foreground">
+                Human-centered design, HCI, UX strategy, usability and human
+                factors, heuristic evaluation, UX audits, and design thinking.
+              </p>
+            </div>
+            <div>
+              <h3 className="font-medium">Interaction &amp; product</h3>
+              <p className="mt-3 leading-relaxed text-muted-foreground">
+                Information architecture, user flows, wireframing, prototyping,
+                interaction flows, responsive design, interface design, and
+                product thinking.
+              </p>
+            </div>
             <div>
               <h3 className="font-medium">Research methods</h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">
                 Qualitative interviews, user observation, usability testing,
-                heuristic evaluation, personas, journey mapping, experimental
-                study design, SUS, UEQ+, and mixed methods.
+                heuristic evaluation, persona development, journey mapping,
+                experimental study design, SUS, UEQ+, and mixed methods.
               </p>
             </div>
             <div>
-              <h3 className="font-medium">Design expertise</h3>
+              <h3 className="font-medium">Emerging technologies</h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">
-                Human-centered design, HCI, UX strategy, information
-                architecture, user flows, wireframing, prototyping, responsive
-                interfaces, product thinking, and visual communication.
+                Generative AI in design, human–AI interaction, AR/VR/XR, spatial
+                interaction, and immersive experience design.
               </p>
             </div>
             <div>
-              <h3 className="font-medium">Areas of interest</h3>
+              <h3 className="font-medium">Visual communication</h3>
               <p className="mt-3 leading-relaxed text-muted-foreground">
-                Interaction design, human factors, generative AI, human–AI
-                interaction, AR/VR/XR, spatial interaction, design research,
-                critical practice, and studio-based learning.
+                Visual design, brand identity, graphic design, design systems,
+                and presentation and communication.
               </p>
             </div>
             <div>
@@ -227,11 +265,17 @@ function About() {
 
         <section className="grid gap-6 border-t border-border py-10 md:grid-cols-[12rem_minmax(0,1fr)] md:gap-10">
           <h2 className="text-xs font-bold tracking-widest text-muted-foreground uppercase">
-            Certifications
+            Certifications &amp; awards
           </h2>
           <ul className="space-y-3 text-muted-foreground">
             <li>IBM — Artificial Intelligence Fundamentals</li>
             <li>Designwings UX/UI School — Spatial Design Workshop</li>
+            <li>
+              UPES, Shodh Grant-funded Research — Protecting Himalayan
+              Biodiversity: An AI-Based Approach to Ecosystem Monitoring and
+              Conservation
+            </li>
+            <li>Deans Award, UPES — For exemplary overall performance</li>
           </ul>
         </section>
       </main>
