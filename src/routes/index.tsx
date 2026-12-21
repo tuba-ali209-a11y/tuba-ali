@@ -2,6 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { categories, projects } from "@/lib/projects";
 import { ProjectCard } from "@/components/ProjectCard";
 import { SiteNav, SiteFooter } from "@/components/SiteChrome";
+import { PortfolioDetails } from "@/components/PortfolioDetails";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -51,13 +52,13 @@ function Index() {
         </section>
 
         {/* Work, grouped by type */}
-        <div id="work" className="scroll-mt-8 space-y-28 pb-8">
+        <div id="work" className="mx-auto max-w-5xl scroll-mt-8 space-y-28 pb-8">
           {categories.map((cat) => (
             <section key={cat}>
               <h2 className="mb-10 text-sm font-bold tracking-widest text-muted-foreground uppercase">
                 {cat}
               </h2>
-              <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
+              <div className="grid gap-x-10 gap-y-16 md:grid-cols-2">
                 {projects
                   .filter((p) => p.category === cat)
                   .map((p) => (
@@ -69,6 +70,7 @@ function Index() {
         </div>
       </main>
 
+      <PortfolioDetails />
       <SiteFooter />
     </div>
   );
