@@ -126,7 +126,7 @@
     display: grid;
     grid-template-columns: minmax(130px, 0.32fr) minmax(0, 1fr);
     gap: clamp(1.5rem, 4vw, 3.75rem);
-    padding: clamp(4.5rem, 9vw, 7.5rem) 0;
+    padding: clamp(3rem, 6vw, 5rem) 0;
     border-top: 1px solid var(--border);
   }
 
@@ -693,7 +693,7 @@
     }
 
     .portfolio-section {
-      padding: 4.5rem 0;
+      padding: 3rem 0;
     }
 
     .portfolio-title {
